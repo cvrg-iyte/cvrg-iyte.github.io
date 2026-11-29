@@ -178,7 +178,8 @@ Multi-view Structure-from-Motion for Hybrid Camera Scenarios</a>
 <br>
 
 <p><font face="Verdana, Arial, Helvetica, sans-serif" size="1">
-Benchmarking Personalization Methods for Text-to-Image Generation: Dataset, Metric, and a Comprehensive Evaluation Framework
+<a href="https://openreview.net/pdf?id=nhS2q19ZMA" target="blank">
+Benchmarking Personalization Methods for Text-to-Image Generation: Dataset, Metric, and a Comprehensive Evaluation Framework </a>
 <br><i>Ozbay, K., Bastanlar, Y.</i>
 <br>ECCV 2026 Workshop on Instance-Level Recognition and Generation, 8-12 Sept 2026.
 
@@ -188,7 +189,8 @@ A Deep Learning Benchmark for Wound Tissue Segmentation
 <br>ECCV 2026 Workshop on Medical Foundation Models and Benchmarks, 8-12 Sept 2026.
   
 <p><font face="Verdana, Arial, Helvetica, sans-serif" size="1">
-Detection and Classification of Aerial Objects Under Multimodal, Multi Resolution and Small Object Conditions
+<a href="https://ieeexplore.ieee.org/document/11772340" target="blank">
+Detection and Classification of Aerial Objects Under Multimodal, Multi Resolution and Small Object Conditions </a>
 <br><i>Karimli, I., Kurt, A., Menekse, M.F., Uysal, H.T., Bastanlar, Y.</i>
 <br>Innovations in Intelligent Systems and Applications Conference (ASYU 2026), 9-11 Sept 2026.
  
