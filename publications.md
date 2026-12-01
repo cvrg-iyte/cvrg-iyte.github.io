@@ -184,7 +184,8 @@ Benchmarking Personalization Methods for Text-to-Image Generation: Dataset, Metr
 <br>ECCV 2026 Workshop on Instance-Level Recognition and Generation, 8-12 Sept 2026.
 
 <p><font face="Verdana, Arial, Helvetica, sans-serif" size="1">
-A Deep Learning Benchmark for Wound Tissue Segmentation
+<a href="https://arxiv.org/abs/2611.39948" target="blank"> 
+A Deep Learning Benchmark for Wound Tissue Segmentation </a>
 <br><i>Rollas, C., Gullu, M.K., Alici, I.O., Colak, B., Bastanlar, Y.</i>
 <br>ECCV 2026 Workshop on Medical Foundation Models and Benchmarks, 8-12 Sept 2026.
   
