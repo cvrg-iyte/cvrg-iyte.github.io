@@ -3,9 +3,11 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Computer Vision Research Group (CVRG)
+title: CVRG · Computer Vision Research Group at IZTECH
+url: https://cvrg-iyte.github.io
+lang: en
 description: > # this means to ignore newlines until "timezone:"
- Group targets to conduct research on the cutting-edge topics of computer vision related research areas.
+ Computer Vision Research Group at İzmir Institute of Technology. Research in computer vision, deep learning, visual localization, and generative AI.
 timezone: Europe/Istanbul
 excerpt_separator: "<!-- excerpt -->"
 

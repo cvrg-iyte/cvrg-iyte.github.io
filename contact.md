@@ -1,13 +1,7 @@
 ---
-layout: page
-title: Research Group Contact Information
+layout: default
+title: Contact
+description: Get in touch with the Computer Vision Research Group at İzmir Institute of Technology.
 permalink: /about/contact
 ---
-
-{% include figure.html position="right" caption="The location of the lab." html='<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1605.6179162566357!2d26.641368515830944!3d38.32045371485281!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x122e1226ac0661e0!2zxLBZVEUgQmlsZ2lzYXlhciBNw7xoZW5kaXNsacSfaSBCw7Zsw7xtw7w!5e0!3m2!1str!2str!4v1618489701386!5m2!1str!2str" width="400" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>' %}
-
-### Research Group Information
-
-If you have questions, or would like to get more information about CVRG, feel free to reach out to us at [cvrg@iyte.edu.tr](mailto:cvrg@iyte.edu.tr).
-
-Our mailing address is `CVRG Lab, Gulbahce Campus, Bilgisayar Mühendisliği, 35430, Urla, Izmir, TR`
+<div class="container page-shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span>/</span><span>Contact</span></nav><header class="page-heading"><h1>Contact</h1><p class="page-description">Contact information and directions to the CVRG lab.</p></header><div class="contact-grid"><div class="contact-information"><div class="contact-block"><span class="focus-icon">{% include icon.html name="mail" %}</span><h2>Email</h2><p>For enquiries about the group and our research.</p><a class="contact-email" href="mailto:{{ site.email }}">{{ site.email }}</a></div><div class="contact-block"><span class="focus-icon">{% include icon.html name="pin" %}</span><h2>Address</h2><address>Computer Vision Research Group<br>Department of Computer Engineering<br>İzmir Institute of Technology<br>Gülbahçe Campus, 35430 Urla<br>İzmir, Türkiye</address><a class="text-link" href="https://www.google.com/maps/search/?api=1&query=Izmir+Institute+of+Technology+Computer+Engineering">Get directions {% include icon.html name="external" %}</a></div></div><div class="contact-map"><iframe title="Location of the Computer Engineering Department at İzmir Institute of Technology" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1605.6179162566357!2d26.641368515830944!3d38.32045371485281!2m3!1f0!2f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x122e1226ac0661e0!2zxLBZVEUgQmlsZ2lzYXlhciBNw7xoZW5kaXNsacSfaSBCw7Zsw7xtw7w!5e0!3m2!1str!2str!4v1618489701386!5m2!1str!2str" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe><div class="map-caption">{% include icon.html name="pin" %}<span>Gülbahçe Campus · Urla, İzmir</span></div></div></div></div>

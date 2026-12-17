@@ -1,0 +1,6 @@
+{% assign p = include.publication %}
+<article class="publication" data-publication data-year="{{ p.year }}" data-type="{{ p.type }}">
+  <div class="publication-year">{{ p.year }}<span>{{ p.type }}</span></div>
+  <div class="publication-body"><h3>{% if p.url != '' %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3><p class="publication-authors">{{ p.authors }}</p><p class="publication-venue">{{ p.venue }}</p>{% if p.links.size > 0 %}<div class="publication-resources">{% for link in p.links %}<a href="{{ link.url | relative_url }}">{{ link.label }}</a>{% endfor %}</div>{% endif %}</div>
+  {% if p.url != '' %}<a class="publication-open" href="{{ p.url | relative_url }}" aria-label="Read {{ p.title | escape }}">{% include icon.html name="external" %}</a>{% endif %}
+</article>

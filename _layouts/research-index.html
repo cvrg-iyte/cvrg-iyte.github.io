@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<div class="container page-shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span>/</span><span>Research</span></nav><header class="page-heading"><h1>Research</h1><p class="page-description">{{ page.description }}</p></header>
+{% if content != empty %}<div class="prose page-content">{{ content }}</div>{% endif %}
+<div class="filter-tabs js-only" role="group" aria-label="Filter research by topic"><button class="active" type="button" data-project-filter="all" aria-pressed="true">All research</button><button type="button" data-project-filter="generative" aria-pressed="false">Generative AI</button><button type="button" data-project-filter="localization" aria-pressed="false">3D & localization</button><button type="button" data-project-filter="robotics" aria-pressed="false">Autonomous systems</button><button type="button" data-project-filter="understanding" aria-pressed="false">Visual understanding</button></div>
+<p class="sr-only" id="project-result-count" role="status" aria-live="polite"></p>
+<div class="project-grid">{% for project in page.projects %}<article class="project-card" data-project data-topic="{{ project.filter }}"><a class="project-card-image" href="{{ project.url | relative_url }}"><img src="{{ project.image | relative_url }}" alt="{{ project.full_title | escape }}" width="650" height="340" loading="lazy"><span class="project-status {% if project.status == 'Ongoing' %}ongoing{% endif %}">{{ project.status }}</span></a><div class="project-card-body"><p class="eyebrow">{{ project.area }}</p><h2><a href="{{ project.url | relative_url }}">{{ project.full_title }}</a></h2><p>{{ project.description }}</p><div class="project-card-foot"><span>{{ project.years }}</span><a href="{{ project.url | relative_url }}">View research</a></div></div></article>{% endfor %}</div></div>
+

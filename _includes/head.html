@@ -1,56 +1,22 @@
 <head>
-  <!-- Required meta tags -->
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
-
-  {%- assign front-page = site.pages | where: 'name', 'index.md' | first -%}
-
-  <!-- facebook open graph tags -->
-  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}"/>
-  <meta property="og:url" content="{{ page.url | absolute_url }}"/>
-  <meta property="og:site_name" content="{{ site.title }}"/>
-  <meta property="og:image" content="{{ page.cover-images[0].image-link | default: page.cover-images[0] | default: front-page.cover-images[0].image-link }}"/>
-
-  <!-- twitter card tags additive with the og: tags -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:site" content="@{{ site.twitter_username }}" />
-  <meta name="twitter:domain" content="{{ site.url }}"/>
-  <meta name="twitter:url" content="{{ page.url | absolute_url }}"/>
-  <meta name="twitter:image" content="{{ page.cover-images[0].image-link | default: page.cover-images[0] | default: front-page.cover-images[0].image-link }}"/>
-
-  {%- if page.title -%}
-  <title>{{ page.title | append: ' | ' | append: site.title }}</title>
-  <meta property="og:title" content="{{ page.title | append: ' | ' | append: site.title }}"/>
-  <meta name="twitter:title" content="{{ page.title | append: ' | ' | append: site.title }}"/>
-  {%- else -%}
-  <title>{{ site.title }}</title>
-  <meta property="og:title" content="{{ site.title }}"/>
-  <meta name="twitter:title" content="{{ site.title }}"/>
-  {%- endif -%}
-  
-
-  <!-- Description metadata is something else... -->
-  {% if page.excerpt and page.excerpt != page.content %}
-  <meta property="og:description" content="{{ page.excerpt | strip_html | normalize_whitespace | escape }}"/>
-  <meta name="twitter:description" content="{{ page.excerpt | strip_html | normalize_whitespace | escape }}"/>
-  {% else %}
-  <meta property="og:description" content="{{ site.description | strip_html | normalize_whitespace | escape }}"/>
-  <meta name="twitter:description" content="{{ site.description | strip_html | normalize_whitespace | escape }}"/>
-  {% endif %}
-  
-
-  <!-- Atom feed information -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign meta_title = site.title %}{% if page.title %}{% assign meta_title = page.title | append: ' · CVRG at IZTECH' %}{% endif %}
+  {% assign meta_description = page.description | default: site.description %}
+  <title>{{ meta_title | escape }}</title>
+  <meta name="description" content="{{ meta_description | strip_html | normalize_whitespace | escape }}">
+  <meta name="theme-color" content="#000080">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ meta_title | escape }}">
+  <meta property="og:description" content="{{ meta_description | strip_html | normalize_whitespace | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/cvrg_logo.png' | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   {% feed_meta %}
-
-  <!-- Bootstrap CSS -->
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
-
-  <!-- Site specific CSS -->
-  <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}" type='text/css'>
-
-  <!-- Some fonts that might or might not be used -->
-  <link href="https://fonts.googleapis.com/css?family=Libre+Baskerville:400,400i,700" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Poppins:400,400i" rel="stylesheet">
-  <link href='https://fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic,700italic' rel='stylesheet' type='text/css'>
 </head>
