@@ -3,7 +3,7 @@ layout: datasets
 title: Datasets
 description: Image and video datasets, annotations, and calibration data released with our research.
 permalink: /datasets/
-usage_note: Dataset descriptions, annotations, and download links are provided below. Please refer to each dataset’s associated publication and usage terms.
+<!-- usage_note: Dataset descriptions, annotations, and download links are provided below. Please refer to each dataset’s associated publication and usage terms.-->
 
 # Veri setleri: Açıklama ve indirme bağlantılarını ilgili details alanında düzenleyin.
 datasets:
