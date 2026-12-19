@@ -1,16 +1,69 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
-  {% include head.html %}
-
-  <body id="page-top">
-    {% include navbar.html %}
-    {% include carousel-header.html %}
-
-    <main role="main" class="container mt-3">
+---
+layout: default
+---
+{% assign people_page = site.pages | where: 'name', 'active.md' | first %}
+{% assign principal = people_page.people | first %}
+{% assign research_page = site.pages | where: 'name', 'research.md' | first %}
+{% assign publications_page = site.pages | where: 'name', 'publications.md' | first %}
+<div class="container home-content">
+  <section class="lab-introduction" aria-labelledby="lab-title">
+    <div class="lab-intro-copy">
+      <p class="affiliation">{{ page.affiliation }}</p>
+      <h1 id="lab-title">{{ page.heading | default: page.title }}</h1>
       {{ content }}
-    </main>
-   
-    {% include footer.html %}
-    {% include scripts.html %}
-  </body>
-</html>
+      <div class="intro-links">
+        <a href="{{ '/research/' | relative_url }}">Research</a>
+        <a href="{{ '/publications/' | relative_url }}">Publications</a>
+        <a href="{{ '/members/current-members' | relative_url }}">People</a>
+      </div>
+    </div>
+    {% if principal %}
+    <aside class="group-leader">
+      <img src="{{ principal.image | relative_url }}" alt="{{ principal.name | escape }}" width="150" height="175">
+      <div>
+        <span class="sidebar-label">Group leader</span>
+        <h2>{% if principal.role contains 'Professor' %}Prof. {% endif %}{{ principal.name }}</h2>
+        <p>{{ page.department }}<br>{{ page.institution }}</p>
+        <a href="mailto:{{ principal.email }}">{{ principal.email }}</a>
+      </div>
+    </aside>
+    {% endif %}
+  </section>
+  <section class="home-research" aria-labelledby="home-research-title">
+    <div class="section-header"><h2 id="home-research-title">Research</h2><a href="{{ '/research/' | relative_url }}">All projects</a></div>
+    <div class="research-highlights">
+      {% for project_id in page.featured_projects %}
+      {% assign project = research_page.projects | where: 'id', project_id | first %}
+      {% if project %}
+      <article>
+        <a class="highlight-image" href="{{ project.url | relative_url }}"><img src="{{ project.image | relative_url }}" alt="{{ project.full_title | escape }}" width="500" height="220"></a>
+        <p class="research-area">{{ project.area }}</p>
+        <h3><a href="{{ project.url | relative_url }}">{{ project.full_title }}</a></h3>
+      </article>
+      {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+  <div class="home-columns">
+    <section class="home-news" aria-labelledby="news-title">
+      <div class="section-header"><h2 id="news-title">News</h2></div>
+      <div class="news-list">
+        {% for item in page.news %}
+        <article class="news-item">
+          <time datetime="{{ item.date }}">{{ item.display_date }}</time>
+          <div><h3><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3><p>{{ item.text }}</p></div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+    <aside class="home-sidebar">
+      <section><h2>Research areas</h2><ul>{% for area in page.research_areas %}<li>{{ area }}</li>{% endfor %}</ul></section>
+      <section><h2>Resources</h2>{% for resource in page.resources %}<a href="{{ resource.url | relative_url }}">{{ resource.title }}</a>{% endfor %}</section>
+    </aside>
+  </div>
+  <section class="home-publications" aria-labelledby="selected-publications-title">
+    <div class="section-header"><h2 id="selected-publications-title">Selected publications</h2><a href="{{ '/publications/' | relative_url }}">All publications</a></div>
+    {% assign selected = publications_page.publications | where: 'featured', true | sort: 'featured_order' %}
+    {% for publication in selected %}{% include publication.html publication=publication %}{% endfor %}
+  </section>
+</div>

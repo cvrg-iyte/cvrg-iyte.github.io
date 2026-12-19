@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<div class="container page-shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span>/</span><span>Publications</span></nav><header class="page-heading"><h1>Publications</h1><p class="page-description">{{ page.description }}</p></header>
+{% if content != empty %}<div class="prose page-content">{{ content }}</div>{% endif %}
+<div class="publication-toolbar js-only"><label class="search-field">{% include icon.html name="search" %}<span class="sr-only">Search publications by title, author, or venue</span><input type="search" id="publication-search" placeholder="Search by title, author, or venue…" autocomplete="off"></label><label class="select-field"><span>Year</span><select id="publication-year"><option value="all">All years</option>{% assign years = page.publications | map: 'year' | uniq | sort | reverse %}{% for year in years %}<option value="{{ year }}">{{ year }}</option>{% endfor %}</select></label><label class="select-field"><span>Type</span><select id="publication-type"><option value="all">All types</option><option>Journal</option><option>Conference</option><option>Book chapter</option><option>National conference</option><option>Thesis</option></select></label></div>
+<div class="publication-list-meta"><p id="publication-count" role="status" aria-live="polite">{{ page.publications.size }} publications</p><button class="reset-filters js-only" type="button" id="reset-filters" hidden>Clear filters</button><span>Newest first</span></div>
+<div class="publication-list">{% assign publications = page.publications | sort: 'year' | reverse %}{% for publication in publications %}{% include publication.html publication=publication %}{% endfor %}</div>
+<div class="empty-state" id="publication-empty" hidden><span class="focus-icon">{% include icon.html name="search" %}</span><h2>No publications found.</h2><p>Try another title, author, year, or publication type.</p><button type="button" class="button button-primary" id="empty-reset">Clear filters</button></div>
+<p class="copyright-notice">{{ page.copyright_notice }}</p></div>

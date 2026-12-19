@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en">
+  {% include head.html %}
+  <body class="{% if page.body_class %}{{ page.body_class }}{% else %}interior-page{% endif %}" id="page-top">
+    {% include navbar.html %}
+    <main id="main-content">{{ content }}</main>
+    {% include footer.html %}
+    {% include scripts.html %}
+  </body>
+</html>

@@ -1,55 +1,64 @@
 ---
 layout: home
-cover-images:
-  - image-link: /assets/img/research/PEFT2.png
-    image-position: center
-    url: https://cvrg-iyte.github.io/research
-    caption:
-      position: center
-      text: >
-        ## Personalization Methods for Text-to-Image Generation
+title: Computer Vision Research Group
+description: Computer vision and deep learning research at İzmir Institute of Technology.
+body_class: home-page
+heading: Computer Vision<br>Research Group
+affiliation: İzmir Institute of Technology · Department of Computer Engineering
+department: Department of Computer Engineering
+institution: İzmir Institute of Technology
 
-  - image-link: /assets/img/research/wound_tissue.png
-    image-position: center
-    url: https://cvrg-iyte.github.io/research
-    caption:
-      position: center
-      text: >
-        ## Deep Learning Benchmark for Wound Tissue Segmentation
-    
-  - image-link: /assets/img/research/endoscope2.png
-    image-position: center
-    url: https://cvrg-iyte.github.io/research
-    caption:
-      position: center
-      text: >
-        ## Guiding Robotic Endoscope via Surgical Instrument Detection and Tracking
+# Ana sayfa: Proje id değerleri research.md içinden alınır. Haberleri news listesinde düzenleyin.
+featured_projects:
+  - personalization
+  - panoramic-localization
+  - maneuver-prediction
+research_areas:
+  - Visual localization & image matching
+  - Deep learning & generative AI
+  - Vision for autonomous driving
+  - 3D reconstruction
+  - Omnidirectional cameras
+  - Object detection & tracking
+resources:
+  - title: Datasets and annotations
+    url: /datasets/
 
-        
+  - title: Group GitHub repositories
+    url: https://github.com/cvrg-iyte
 
-    
-cover-image-controls: false
-cover-image-indicators: true
+  - title: Contact and lab location
+    url: /about/contact
+news:
+  - date: "2026-08"
+    display_date: Aug 2026
+    tag: Conference
+    title: Two papers at ECCV 2026 workshops
+    text: Our work on personalized text-to-image generation and wound tissue segmentation was presented at ECCV workshops.
+    url: /publications/
+
+  - date: "2026-08"
+    display_date: Aug 2026
+    tag: Conference
+    title: Aerial object recognition at ASYU 2026
+    text: Research on aerial object detection and classification under multimodal, multi-resolution, and small-object conditions.
+    url: /publications/
+
+  - date: "2026-04"
+    display_date: Apr 2026
+    tag: Journal
+    title: Deep learning for MR brake modeling
+    text: New work published in Engineering Science and Technology, an International Journal.
+    url: https://doi.org/10.1016/j.jestch.2026.102371
+
+  - date: "2026-03"
+    display_date: Mar 2026
+    tag: Journal
+    title: BrAIn morphology analysis system published
+    text: Our collaborative work appears in Bioengineering & Translational Medicine.
+    url: https://doi.org/10.1002/btm2.70123
 ---
 
-Group targets to conduct research on the cutting-edge topics of computer vision related research areas such as:
+Our research focuses on computer vision and deep learning, including visual localization, image generation, omnidirectional vision, and perception for autonomous systems.
 
-* Visual localization
-* Vision for autonomous driving and ADAS
-* Visual object detection/classification
-* 3D reconstruction from images
-* Omnidirectional cameras
-* Object tracking, Vision for robotics
-
-
-#### Recent News
-* August, 2026 - Two papers were presented in [ECCV 2026](https://eccv.ecva.net/Conferences/2026) Workshops. 1) "A Deep Learning Benchmark for Wound Tissue Segmentation" in Workshop on Medical Foundation Models and Benchmarks. 2) "Benchmarking Personalization Methods for Text-to-Image Generation: Dataset, Metrics, and a Comprehensive Evaluation Framework" in Workshop on Instance-Level Recognition and Generation.
-* August, 2026 - One paper was presented in ASYU 2026. "Detection and Classification of Aerial Objects Under Multimodal, Multi Resolution and Small Object Conditions" in [Innovations in Intelligent Systems and Applications Conference (ASYU 2026), 9-11 September 2026](https://asyu2026.ozyegin.edu.tr/en).
-* Apr, 2026 - Journal paper published. "[Hysteresis modeling of magnetorheological fluid-based (MR) brakes with deep learning](https://authors.elsevier.com/sd/article/S2215-0986(26)00097-2)" in Engineering Science and Technology, an International Journal (Q1).
-* Mar, 2026 - Journal paper published. "[BrAIn: A comprehensive artificial intelligence-based morphology analysis system for brain organoids and neuroscience](https://doi.org/10.1002/btm2.70123)" in Bioengineering & Translational Medicine, Wiley (Q1).
-
-<!-- * April, 2025 - Journal paper published. "[GGNN: Group-Guided Nearest Neighbors for Efficient Image Matching](https://rdcu.be/ejZzt)" in Pattern Analysis and Applications, Springer (Q2). -->
-<!-- * May, 2023 - Book chapter published. "Dementia Detection with Deep Networks Using Multi-Modal Image Data" in [Diagnosis of Neurological Disorders Based on Deep Learning Techniques (CRC Press, Taylor & Francis Group)](https://www.taylorfrancis.com/books/edit/10.1201/9781003315452/diagnosis-neurological-disorders-based-deep-learning-techniques-jyotismita-chaki?refId=a8167b42-8243-4e4e-beb7-5df49459bf5f&context=ubx). -->
-
-
-
+CVRG is led by [Prof. Dr. Yalın Baştanlar]({{ '/members/current-members' | relative_url }}) at İzmir Institute of Technology (IZTECH), Türkiye.

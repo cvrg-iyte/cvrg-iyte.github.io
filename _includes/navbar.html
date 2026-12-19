@@ -1,43 +1,25 @@
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
-  <div class="container">
-    <a class="navbar-brand" href="{% link index.md %}">
-      <img src="{{ '/assets/img/cvrg_logo.png' | relative_link }}" class="d-inline-block" alt="iztech ">
-      Computer Vision Research Group
-    </a>
-    <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarCollapse">
-      <ul class="navbar-nav ml-auto">
-        <!-- <li class="nav-item active"> -->
-        <li class="nav-item">
-          <a class="nav-link" href="{% link index.md %}">Home<!-- <span class="sr-only">(current)</span>--></a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="{% link research.md %}">Research</a>
-     <!--     <div class="dropdown-menu" aria-labelledby="research">
-            {% for research in site.research %}
-            <a class="dropdown-item" href="{{ research.url }}">{{research.title}}</a>
-            {% endfor %}
-          </div> -->
-        </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="{% link active.md %}" id="members" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Members</a>
-          <div class="dropdown-menu" aria-labelledby="members">
-            <a class="dropdown-item" href="{% link active.md %}">Current Members</a>
-            <a class="dropdown-item" href="{% link alumni.md %}">Alumni</a>
-          </div>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="{% link publications.md %}">Publications</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="{% link datasets.md %}">Datasets</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="{% link contact.md %}">Contact</a>
-        </li>
-      </ul>
-    </div>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="institution-bar">
+  <div class="container institution-inner">
+    <a href="https://en.iyte.edu.tr/">İzmir Institute of Technology</a>
+    <span>Department of Computer Engineering</span>
+    <span class="institution-location">İzmir, Türkiye</span>
   </div>
-</nav>
+</div>
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="CVRG home">
+      <img class="brand-logo" src="{{ '/assets/img/cvrg_logo.png' | relative_url }}" alt="CVRG" width="100" height="40">
+      <span class="brand-name">Computer Vision<br>Research Group</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">{% include icon.html name="menu" %}</button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/research/' | relative_url }}" {% if page.url contains '/research' %}aria-current="page"{% endif %}>Research</a>
+      <a href="{{ '/publications/' | relative_url }}" {% if page.url contains '/publications' %}aria-current="page"{% endif %}>Publications</a>
+      <a href="{{ '/members/current-members' | relative_url }}" {% if page.url contains '/members' %}aria-current="page"{% endif %}>People</a>
+      <a href="{{ '/datasets/' | relative_url }}" {% if page.url contains '/datasets' %}aria-current="page"{% endif %}>Datasets</a>
+      <a class="nav-contact" href="{{ '/about/contact' | relative_url }}" {% if page.url contains '/about/contact' %}aria-current="page"{% endif %}>Contact</a>
+    </nav>
+  </div>
+</header>

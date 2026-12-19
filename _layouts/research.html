@@ -1,14 +1,4 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
-  {% include head.html %}
-
-  <body id="page-top">
-    {% include navbar.html %}
-    {% include carousel-header.html interval="10000" %}
-    <main role="main" class="container-fluid research-content">
-      {{ content }}
-    </main>
-    {% include footer.html %}
-    {% include scripts.html %}
-  </body>
-</html>
+---
+layout: default
+---
+{% assign research_title = page.title | default: page.excerpt %}<div class="container page-shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span>/</span><a href="{{ '/research/' | relative_url }}">Research</a></nav><header class="page-heading"><h1>{{ research_title }}</h1></header>{% if page.cover-images %}{% assign cover = page.cover-images | first %}<div class="research-detail-image"><img src="{{ cover.image-link | relative_url }}" alt="{{ research_title | escape }}"></div>{% endif %}<div class="prose research-detail">{{ content }}</div><a class="text-link" href="{{ '/research/' | relative_url }}">View all research</a></div>
