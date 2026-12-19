@@ -51,12 +51,6 @@ news:
     text: New work published in Engineering Science and Technology, an International Journal.
     url: https://doi.org/10.1016/j.jestch.2026.102371
 
-  - date: "2026-03"
-    display_date: Mar 2026
-    tag: Journal
-    title: BrAIn morphology analysis system published
-    text: Our collaborative work appears in Bioengineering & Translational Medicine.
-    url: https://doi.org/10.1002/btm2.70123
 ---
 
 Our research focuses on computer vision and deep learning, including visual localization, image generation, omnidirectional vision, and perception for autonomous systems.
