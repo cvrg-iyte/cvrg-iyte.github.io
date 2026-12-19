@@ -27,8 +27,8 @@ resources:
   - title: Group GitHub repositories
     url: https://github.com/cvrg-iyte
 
-  - title: Contact and lab location
-    url: /about/contact
+ <--  title: Contact and lab location
+    url: /about/contact -->
 news:
   - date: "2026-08"
     display_date: Aug 2026
