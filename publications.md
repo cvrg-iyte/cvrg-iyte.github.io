@@ -30,8 +30,6 @@ publications:
     year: 2025
     type: Journal
     links: []
-    featured: true
-    featured_order: 4
 
   - title: "OrganoLabeler: A Quick and Accurate Annotation Tool for Organoid Images"
     url: https://pubs.acs.org/doi/10.1021/acsomega.4c06450
